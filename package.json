@@ -1,0 +1,25 @@
+{
+  "name": "libro-clases-api",
+  "version": "1.0.0",
+  "description": "API RESTful para gestionar alumnos y sus notas (libro de clases).",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "express",
+    "api",
+    "libro de clases",
+    "alumnos",
+    "backend"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
